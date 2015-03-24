@@ -234,8 +234,6 @@ If you pass a callback, you won't get a promise. If no callback passed, you get 
 
 ## Misc
 
-The JavaScript client is now [fully tested](https://github.com/algolia/algoliasearch-client-js/tree/master/test).
-
-We run our tests on [many browsers](https://saucelabs.com/u/algoliasearch-js).
+The JavaScript client is now [fully tested](https://github.com/algolia/algoliasearch-client-js/tree/master/test) in [many browsers](https://saucelabs.com/u/algoliasearch-js).
 
 Our builds are done with [browserify](https://github.com/substack/node-browserify).
