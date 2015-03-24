@@ -169,9 +169,7 @@ of our build.
 
 This was done to support [browsers like IE7](http://caniuse.com/#feat=json).
 
-If you still need to support browsers not providing `JSON.*` functions.
-
-Use this:
+If you still need to support browsers not providing `JSON.*` functions, use this:
 
 ```html
 <!--[if lte IE 7]>
