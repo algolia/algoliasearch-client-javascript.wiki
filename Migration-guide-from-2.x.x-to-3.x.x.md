@@ -1,8 +1,22 @@
 AlgoliaSearch JavaScript client V3 is not backward compatible with V2.
 
-You can skip to [breaking changes](), [new features]() and [fixes]().
-
 If you have any issue, please contact our team at <support@algolia.com>.
+
+## Table of contents
+
+1. [V2](#v2) and [V3](#v3) examples
+1. [Breaking changes](#breaking-changes)
+  - [new AlgoliaSearch() → algoliasearch()](#new-alogliasearch--algoliasearch)
+  - [Removed globals](#removed-globals)
+  - [AlgoliaSearchHelper](#algoliasearchhelper)
+  - [Callback convention](#callback-convention)
+  - [Changed function signatures](#changed-function-signatures)
+  - [Removed JSON2.js](#removed-json2js)
+1. [New features](#new-features)
+  - [UMD compatibility](#umd-compatibility) (and [browserify](#browserify))
+  - [Promises](#promises)
+1. [Fixes](#fixes)
+1. [Misc](#misc)
 
 ## New usage
 
