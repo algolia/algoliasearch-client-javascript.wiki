@@ -17,7 +17,7 @@ If you have any issue, please contact our team at <support@algolia.com>.
   - [Promises](#promises)
 1. [Fixes](#fixes)
 1. [Misc](#misc)
-1. [Can I still use V2?](can-i-still-use-v2)
+1. [Can I still use V2?](#can-i-still-use-v2)
 
 ## New usage
 
