@@ -17,6 +17,7 @@ If you have any issue, please contact our team at <support@algolia.com>.
   - [Promises](#promises)
 1. [Fixes](#fixes)
 1. [Misc](#misc)
+1. [Can I still use V2?](can-i-still-use-v2)
 
 ## New usage
 
@@ -98,8 +99,8 @@ If you were using the AlgoliaSearchHelper, please see the [corresponding project
 Here's a simple example:
 
 ```html
-<script src="//cdn.jsdelivr.net/algoliasearch/3.0/algoliasearch.min.js"></script>
-<script src="//cdn.jsdelivr.net/algoliasearch.helper/1.0/algoliasearch.helper.min.js"></script>
+<script src="//cdn.jsdelivr.net/algoliasearch/3/algoliasearch.min.js"></script>
+<script src="//cdn.jsdelivr.net/algoliasearch.helper/1/algoliasearch.helper.min.js"></script>
 <script>
 var client = algoliasearch('GKDHJFHGN', 'kfhjd02dsfklh');
 
@@ -249,3 +250,9 @@ If you pass a callback, you won't get a promise. If no callback passed, you get 
 The JavaScript client is now [fully tested](https://github.com/algolia/algoliasearch-client-js/tree/master/test) in [many browsers](https://saucelabs.com/u/algoliasearch-js).
 
 Our builds are done with [browserify](https://github.com/substack/node-browserify).
+
+## Can I still use V2?
+
+Yes. If you are using the V2 of our JavaScript client and do not want to upgrade then you can stick to V2.
+
+We have a [V2 branch](https://github.com/algolia/algoliasearch-client-js/tree/V2) where we will publish critical updates. They will then be pushed to [jsDelivr](http://www.jsdelivr.com/#!algoliasearch).
