@@ -32,7 +32,7 @@ index.search('something', function(success, content) {
   // success is true if success or false if error
   // content contains either the results (JS Object) or the error (JS Object)
   console.log(success, content);
-}, { hitsPerPage: 42 });
+}, {hitsPerPage: 42});
 ```
 
 We changed the way we initialize and do callbacks in V3.
@@ -43,7 +43,7 @@ We changed the way we initialize and do callbacks in V3.
 // no more `new AlgoliaSearch(..)` constructor
 var client = algoliasearch('applicationID', 'apiKey');
 var index = client.initIndex('indexName');
-index.search('something', { hitsPerPage: 42 }, function(err, content) {
+index.search('something', {hitsPerPage: 42}, function(err, content) {
   // err is null if success or an `Error` object if failure
   // content contains the results or `undefined` if failure
   console.log(err, content);
@@ -104,7 +104,7 @@ Here's a simple example:
 <script>
 var client = algoliasearch('GKDHJFHGN', 'kfhjd02dsfklh');
 
-var helper = algoliasearchHelper( client, 'myMainIndex', { 
+var helper = algoliasearchHelper(client, 'myMainIndex', { 
   facets : ['mainCharacterFirstName', 'year'],
   disjunctiveFacets : ['producer']
 });
