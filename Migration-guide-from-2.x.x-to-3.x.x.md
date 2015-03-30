@@ -2,15 +2,34 @@ AlgoliaSearch JavaScript client V3 is not backward compatible with V2.
 
 If you have any issue, please contact our team at <support@algolia.com>.
 
+## V3 usage
+
+The latest V3 release can always be found at [//cdn.jsdelivr.net/algoliasearch/3/algoliasearch.min.js](//cdn.jsdelivr.net/algoliasearch/3/algoliasearch.min.js), you can now use [module loaders](#umd-compatibility).
+
+```js
+// no more `new AlgoliaSearch(..)` constructor
+var client = algoliasearch('applicationID', 'apiKey', params);
+var index = client.initIndex('indexName');
+
+// callback is always the last parameter
+index.search('something', {hitsPerPage: 42}, function(err, content) {
+  // err is null if success or an `Error` object if failure
+  // content contains the results if no error
+  console.log(err, content);
+});
+```
+
+Are you using the `AlgoliaSearchHelper`? Then read [AlgoliaSearchHelper](#algoliasearchhelper) usage.
+
 ## Table of contents
 
-1. [V2](#v2) and [V3](#v3) examples
-1. [Breaking changes](#breaking-changes)
+1. [Important breaking changes](#important-breaking-changes)
   - [new AlgoliaSearch() → algoliasearch()](#new-alogliasearch--algoliasearch)
-  - [Removed globals](#removed-globals)
-  - [AlgoliaSearchHelper](#algoliasearchhelper)
   - [Callback convention](#callback-convention)
-  - [Changed function signatures](#changed-function-signatures)
+  - [New function signatures](#changed-function-signatures)
+  - [AlgoliaSearchHelper](#algoliasearchhelper) usage
+1. [Other breaking changes](#other-breaking-changes)
+  - [Removed globals](#removed-globals)
   - [Removed JSON2.js](#removed-json2js)
 1. [New features](#new-features)
   - [UMD compatibility](#umd-compatibility) (and [browserify](#browserify))
@@ -19,40 +38,7 @@ If you have any issue, please contact our team at <support@algolia.com>.
 1. [Misc](#misc)
 1. [Can I still use V2?](#can-i-still-use-v2)
 
-## New usage
-
-The V3 release can be summarized in this example:
-
-### V2
-
-```js
-var client = new AlgoliaSearch('applicationID', 'apiKey');
-var index = client.initIndex('indexName');
-index.search('something', function(success, content) {
-  // success is true if success or false if error
-  // content contains either the results (JS Object) or the error (JS Object)
-  console.log(success, content);
-}, {hitsPerPage: 42});
-```
-
-We changed the way we initialize and do callbacks in V3.
-
-### V3
-
-```js
-// no more `new AlgoliaSearch(..)` constructor
-var client = algoliasearch('applicationID', 'apiKey');
-var index = client.initIndex('indexName');
-index.search('something', {hitsPerPage: 42}, function(err, content) {
-  // err is null if success or an `Error` object if failure
-  // content contains the results or `undefined` if failure
-  console.log(err, content);
-});
-```
-
-## Breaking changes
-
-Now let's see in detail what changed.
+## Important breaking changes
 
 ### new AlogliaSearch(..) => algoliasearch(..)
 
@@ -80,16 +66,6 @@ If you call `algoliasearch(..)` without an `applicationID` or `apiKey`, it will 
  - If you pass a hosts list to the JavaScript client it will be used without any changes
  - In V2 we cloned and modified the provided hosts list: shuffling and adding a DSN host. This is no more the case
 
-### Removed globals
-
-These globals were removed and will `throw` if you use them:
-- `window.AlgoliaSearch`
-- `window.AlgoliaSearchHelper` (see [AlgoliaSearchHelper](#algoliasearchhelper))
-- `window.ALGOLIA_VERSION` => `algoliasearch.version`
-
-There's now only one exported global function: `algoliasearch`,
-see [UMD compatibility](#umd-compatibility) to know more.
-
 ### AlgoliaSearchHelper
 
 The AlgoliaSearchHelper was removed and put into a [separate library](https://github.com/algolia/algoliasearch-helper-js).
@@ -114,7 +90,7 @@ helper.addDisjunctiveRefine('director', 'Sofia Coppola');
 
 helper.addRefine('year', '2003');
 
-helper.search('', function(err, content) {
+helper.search('', {}, function(err, content) {
   console.log(err, content);
 });
 </script>
@@ -163,9 +139,21 @@ Due to the change in the [callback convention](#callback-convention), we modifie
   - V2: index.browse(page, cb[, hitsPerPage])
   - V3: index.browse(page[, hitsPerPage, cb])
 
+## Other breaking changes
+
+### Removed globals
+
+These globals were removed and will `throw` if you use them:
+- `window.AlgoliaSearch`
+- `window.AlgoliaSearchHelper` (see [AlgoliaSearchHelper](#algoliasearchhelper))
+- `window.ALGOLIA_VERSION` => `algoliasearch.version`
+
+There's now only one exported global function: `algoliasearch`,
+see [UMD compatibility](#umd-compatibility) to know more.
+
 ### Removed [JSON2.js](https://github.com/douglascrockford/JSON-js)
 
-In ᵛ² we were previously including [JSON2.js](https://github.com/douglascrockford/JSON-js) as part
+In V2 we were previously including [JSON2.js](https://github.com/douglascrockford/JSON-js) as part
 of our build.
 
 This was done to support [browsers like IE7](http://caniuse.com/#feat=json).
