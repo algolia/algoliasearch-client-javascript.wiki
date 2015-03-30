@@ -2,7 +2,7 @@ AlgoliaSearch JavaScript client V3 is not backward compatible with V2.
 
 If you have any issue, please contact our team at <support@algolia.com>.
 
-## V3 usage
+## tl;dr;
 
 The latest V3 release can always be found at [//cdn.jsdelivr.net/algoliasearch/3/algoliasearch.min.js](//cdn.jsdelivr.net/algoliasearch/3/algoliasearch.min.js), you can now use [module loaders](#umd-compatibility).
 
