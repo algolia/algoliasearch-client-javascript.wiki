@@ -24,7 +24,7 @@ Are you using the `AlgoliaSearchHelper`? Then read [AlgoliaSearchHelper](#algoli
 
 ## Table of contents
 
-1. [Important breaking changes](#important-breaking-changes): what you need to modify
+1. [Migrate your code to V3](migrate-your-code-to-v3)
   - [Initialization](#initialization)
   - [New callback convention](#callback-convention)
   - [New function signatures](#changed-function-signatures)
@@ -37,7 +37,7 @@ Are you using the `AlgoliaSearchHelper`? Then read [AlgoliaSearchHelper](#algoli
 1. [Misc](#misc)
 1. [Can I still use V2?](#can-i-still-use-v2)
 
-## Important breaking changes
+## Migrate your code to V3
 
 ### Initialization
 
