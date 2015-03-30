@@ -24,15 +24,15 @@ Are you using the `AlgoliaSearchHelper`? Then read [AlgoliaSearchHelper](#algoli
 
 ## Table of contents
 
-1. [Migrate your code to V3](migrate-your-code-to-v3)
-  - [Initialization](#initialization)
-  - [New callback convention](#callback-convention)
-  - [New function signatures](#changed-function-signatures)
-  - [AlgoliaSearchHelper](#algoliasearchhelper) usage
+1. [Migrate your code to V3](#migrate-your-code-to-v3)
+ 1. [Initialization](#initialization)
+ 1. [New callback convention](#callback-convention)
+ 1. [New function signatures](#changed-function-signatures)
+ 1. [AlgoliaSearchHelper](#algoliasearchhelper) usage
 1. [Other breaking changes](#other-breaking-changes)
 1. [New features](#new-features)
-  - [UMD compatibility](#umd-compatibility) (and [browserify](#browserify))
-  - [Promises](#promises)
+ - [UMD compatibility](#umd-compatibility) (and [browserify](#browserify))
+ - [Promises](#promises)
 1. [Fixes](#fixes)
 1. [Misc](#misc)
 1. [Can I still use V2?](#can-i-still-use-v2)
