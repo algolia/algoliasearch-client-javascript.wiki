@@ -8,7 +8,7 @@ The latest V3 release can always be found at [//cdn.jsdelivr.net/algoliasearch/3
 
 ```js
 // No more `new AlgoliaSearch(..)` constructor
-var client = algoliasearch('applicationID', 'apiKey', params);
+var client = algoliasearch('applicationID', 'apiKey', opts);
 var index = client.initIndex('indexName');
 
 // Callback convention: callback is always the last parameter
@@ -24,14 +24,12 @@ Are you using the `AlgoliaSearchHelper`? Then read [AlgoliaSearchHelper](#algoli
 
 ## Table of contents
 
-1. [Important breaking changes](#important-breaking-changes)
-  - [new AlgoliaSearch() → algoliasearch()](#new-algoliasearch--algoliasearch)
-  - [Callback convention](#callback-convention)
+1. [Important breaking changes](#important-breaking-changes): what you need to modify
+  - [Initialization](#initialization)
+  - [New callback convention](#callback-convention)
   - [New function signatures](#changed-function-signatures)
   - [AlgoliaSearchHelper](#algoliasearchhelper) usage
 1. [Other breaking changes](#other-breaking-changes)
-  - [Removed globals](#removed-globals)
-  - [Removed JSON2.js](#removed-json2js)
 1. [New features](#new-features)
   - [UMD compatibility](#umd-compatibility) (and [browserify](#browserify))
   - [Promises](#promises)
@@ -41,13 +39,21 @@ Are you using the `AlgoliaSearchHelper`? Then read [AlgoliaSearchHelper](#algoli
 
 ## Important breaking changes
 
-### new AlgoliaSearch(..) => algoliasearch(..)
+### Initialization
 
-As we saw it, you must now use `algoliasearch('applicationID', 'apiKey'[, opts])` to initialize an API client.
+V2:
+```js
+new AlgoliaSearch(applicationID, apiKey, opts);
+```
 
-If you call `algoliasearch(..)` without an `applicationID` or `apiKey`, it will `throw`.
+V3:
+```js
+algoliasearch(applicationID, apiKey, opts);
+```
 
-#### Removed `opts`
+Calling `algoliasearch(..)` without an `applicationID` or `apiKey` will now `throw` an `Error`.
+
+#### Removed initialization `opts`
 
 - `opts.dsnHost` - Used to specify a particular [Distributed Search Network](https://www.algolia.com/dsn) host.
  - use `opts.hosts: [dsnHost, host, host]` if you really need it
@@ -55,12 +61,12 @@ If you call `algoliasearch(..)` without an `applicationID` or `apiKey`, it will 
  - use `opts.hosts: [host, host]` if you really need it
 - `opts.jsonp` - Used to force/disable JSONP fallback. The client is now smart enough to automatically do the switch efficiently.
 
-#### Renamed `opts`
+#### Renamed initialization `opts`
 
 - `opts.requestTimeoutInMs` is now `opts.timeout`
 - `opts.method` is now `opts.protocol`
 
-#### `opts` behavior change
+#### initialization `opts` behavior change
 
 - `opts.protocol` (in V2 `opts.method`) must be used as `http:` or `https:`
 - `opts.hosts`
