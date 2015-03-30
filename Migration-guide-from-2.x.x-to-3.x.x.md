@@ -2,26 +2,6 @@ AlgoliaSearch JavaScript client V3 is not backward compatible with V2.
 
 If you have any issue, please contact our team at <support@algolia.com>.
 
-## tl;dr;
-
-The latest V3 release can always be found at [//cdn.jsdelivr.net/algoliasearch/3/algoliasearch.min.js](//cdn.jsdelivr.net/algoliasearch/3/algoliasearch.min.js), you can now use [module loaders](#umd-compatibility).
-
-```js
-// No more `new AlgoliaSearch(..)` constructor
-var client = algoliasearch('applicationID', 'apiKey', opts);
-var index = client.initIndex('indexName');
-
-// Callback convention: callback is always the last parameter
-index.search('something', {hitsPerPage: 42}, function(err, content) {
-  // Error convention:
-  // err is `null` if success or an `Error` object if failure
-  // content contains the results if no error
-  console.log(err, content);
-});
-```
-
-Are you using the `AlgoliaSearchHelper`? Then read [AlgoliaSearchHelper](#algoliasearchhelper) usage.
-
 ## Table of contents
 
 1. [Migrate your code to V3](#migrate-your-code-to-v3)
