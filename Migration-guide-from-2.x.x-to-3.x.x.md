@@ -14,8 +14,8 @@ var index = client.initIndex('indexName');
 // Callback convention: callback is always the last parameter
 index.search('something', {hitsPerPage: 42}, function(err, content) {
   // Error convention:
-  // `err` is null if success or an `Error` object if failure
-  // `content` contains the results if no error
+  // err is `null` if success or an `Error` object if failure
+  // content contains the results if no error
   console.log(err, content);
 });
 ```
@@ -41,12 +41,12 @@ Are you using the `AlgoliaSearchHelper`? Then read [AlgoliaSearchHelper](#algoli
 
 ### Initialization
 
-V2:
+**V2**
 ```js
 new AlgoliaSearch(applicationID, apiKey, opts);
 ```
 
-V3:
+**V3**
 ```js
 algoliasearch(applicationID, apiKey, opts);
 ```
@@ -104,6 +104,22 @@ helper.search('', {}, function(err, content) {
 ```
 
 ### Callback convention
+
+**V2**
+```js
+index.search(query, function(success, content) {
+  // success `true` or `false`
+  // content is either the results or an error message
+}, params);
+```
+
+**V3**
+```js
+index.search(query, params, function(err, content) {
+  // err `null` or `Error` object (with a `message` property)
+  // content contains the results if no error
+});
+```
 
 All asynchronous methods are now using these two conventions:
 - callback is always the last parameter
