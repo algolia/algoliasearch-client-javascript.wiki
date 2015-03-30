@@ -25,7 +25,7 @@ Are you using the `AlgoliaSearchHelper`? Then read [AlgoliaSearchHelper](#algoli
 ## Table of contents
 
 1. [Important breaking changes](#important-breaking-changes)
-  - [new AlgoliaSearch() → algoliasearch()](#new-alogliasearch--algoliasearch)
+  - [new AlgoliaSearch() → algoliasearch()](#new-algoliasearch--algoliasearch)
   - [Callback convention](#callback-convention)
   - [New function signatures](#changed-function-signatures)
   - [AlgoliaSearchHelper](#algoliasearchhelper) usage
@@ -41,7 +41,7 @@ Are you using the `AlgoliaSearchHelper`? Then read [AlgoliaSearchHelper](#algoli
 
 ## Important breaking changes
 
-### new AlogliaSearch(..) => algoliasearch(..)
+### new AlgoliaSearch(..) => algoliasearch(..)
 
 As we saw it, you must now use `algoliasearch('applicationID', 'apiKey'[, opts])` to initialize an API client.
 
