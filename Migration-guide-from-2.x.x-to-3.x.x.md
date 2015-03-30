@@ -27,7 +27,7 @@ Are you using the `AlgoliaSearchHelper`? Then read [AlgoliaSearchHelper](#algoli
 1. [Migrate your code to V3](#migrate-your-code-to-v3)
  1. [Initialization](#initialization)
  1. [AlgoliaSearchHelper](#algoliasearchhelper) usage
- 1. [callback position](#callback-convention)
+ 1. [callback conventions](#callback-conventions)
  1. [New function signatures](#changed-function-signatures)
 1. [Other breaking changes](#other-breaking-changes)
 1. [New features](#new-features)
@@ -105,7 +105,7 @@ helper.search('', {}, function(err, content) {
 </script>
 ```
 
-### Callback convention
+### Callback conventions
 
 **V2**
 ```js
