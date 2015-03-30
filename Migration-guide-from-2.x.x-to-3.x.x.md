@@ -14,8 +14,8 @@ var index = client.initIndex('indexName');
 // Callback convention: callback is always the last parameter
 index.search('something', {hitsPerPage: 42}, function(err, content) {
   // Error convention:
-  // err is null if success or an `Error` object if failure
-  // content contains the results if no error
+  // `err` is null if success or an `Error` object if failure
+  // `content` contains the results if no error
   console.log(err, content);
 });
 ```
