@@ -53,6 +53,8 @@ algoliasearch(applicationID, apiKey, opts);
 
 Calling `algoliasearch(..)` without an `applicationID` or `apiKey` will now `throw` an `Error`.
 
+If you were providing some options in `opts`, continue reading.
+
 #### Removed initialization `opts`
 
 - `opts.dsnHost` - Used to specify a particular [Distributed Search Network](https://www.algolia.com/dsn) host.
