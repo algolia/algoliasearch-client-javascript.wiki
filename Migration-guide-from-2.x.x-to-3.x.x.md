@@ -5,6 +5,7 @@ If you have any issue, please contact our team at <support@algolia.com>.
 ## Table of contents
 
 1. [Migrate your code to V3](#migrate-your-code-to-v3)
+ 1. [Where to find the V3?](#where-to-find-the-v3)
  1. [Initialization](#initialization)
  1. [AlgoliaSearchHelper](#algoliasearchhelper) usage
  1. [callback conventions](#callback-conventions)
@@ -18,6 +19,20 @@ If you have any issue, please contact our team at <support@algolia.com>.
 1. [Can I still use V2?](#can-i-still-use-v2)
 
 ## Migrate your code to V3
+
+### Where to find the V3?
+
+The latest V3 can always be found at [//cdn.jsdelivr.net/algoliasearch/3/algoliasearch.min.js](//cdn.jsdelivr.net/algoliasearch/3/algoliasearch.min.js).
+
+If you are using npm, Bower, RequireJS, Browserify, webpack, V3 is compatible with all [module loaders](#umd-compatibility).
+
+```sh
+npm install algoliasearch@3 --save
+```
+
+```sh
+bower install algoliasearch#3 -S
+```
 
 ### Initialization
 
