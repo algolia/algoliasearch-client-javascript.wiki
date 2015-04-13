@@ -3,7 +3,7 @@
 To issue multiple queries, use:
 
 ```js
-client.search({
+client.search([{
   indexName: 'first index',
   query: 'something',
   params: {
@@ -15,7 +15,7 @@ client.search({
   params: {
     hitsPerPage: 200
   }
-});
+}], callback);
 ```
 
 ## client.addQueryInBatch()
@@ -23,7 +23,7 @@ client.search({
 To issue multiple queries, use:
 
 ```js
-client.search({
+client.search([{
   indexName: 'first index',
   query: 'something',
   params: {
@@ -35,7 +35,7 @@ client.search({
   params: {
     hitsPerPage: 200
   }
-});
+}], callback);
 ```
 
 ## client.sendQueriesBatch()
@@ -43,7 +43,7 @@ client.search({
 To issue multiple queries, use:
 
 ```js
-client.search({
+client.search([{
   indexName: 'first index',
   query: 'something',
   params: {
@@ -55,5 +55,5 @@ client.search({
   params: {
     hitsPerPage: 200
   }
-});
+}], callback);
 ```
