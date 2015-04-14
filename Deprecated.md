@@ -57,3 +57,27 @@ client.search([{
   }
 }], callback);
 ```
+
+## client.addUserKeyWithValidity()
+
+You can now use:
+
+```js
+client.addUserKey(acls, {
+  validity,
+  maxQueriesPerIPPerHour,
+  maxHitsPerQuery
+}, callback)
+```
+
+## index.addUserKeyWithValidity()
+
+You can now use:
+
+```js
+index.addUserKey(acls, {
+  validity,
+  maxQueriesPerIPPerHour,
+  maxHitsPerQuery
+}, callback)
+```
