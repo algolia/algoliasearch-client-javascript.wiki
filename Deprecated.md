@@ -64,9 +64,10 @@ You can now use:
 
 ```js
 client.addUserKey(acls, {
-  validity,
-  maxQueriesPerIPPerHour,
-  maxHitsPerQuery
+  validity: value,
+  maxQueriesPerIPPerHour: value,
+  maxHitsPerQuery: value,
+  indexes: value
 }, callback)
 ```
 
@@ -76,8 +77,8 @@ You can now use:
 
 ```js
 index.addUserKey(acls, {
-  validity,
-  maxQueriesPerIPPerHour,
-  maxHitsPerQuery
+  validity: value,
+  maxQueriesPerIPPerHour: value,
+  maxHitsPerQuery: value
 }, callback)
 ```
