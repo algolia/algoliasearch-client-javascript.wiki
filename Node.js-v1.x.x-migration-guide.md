@@ -14,7 +14,7 @@ If you have any issue, please contact our team at <support@algolia.com>.
 1. [New features](#new-features)
  - [Isomorphic module](#isomorphic-module)
  - [Promises](#promises)
- - [Automatic keep-alive](#automatic-keep-alive)
+ - [Automatic keepalive](#automatic-keepalive)
 1. [Can I still use V1?](#can-i-still-use-v1)
 
 ## Migrate your code
@@ -161,6 +161,10 @@ When using the [parse.com build](https://github.com/algolia/algoliasearch-client
 No.
 
 If you pass a callback, you won't get a promise. If no callback passed, you get a promise.
+
+### Automatic keepalive
+
+The Node.js client now automatically use keepalived connections to our servers.
 
 ## Can I still use V1?
 
