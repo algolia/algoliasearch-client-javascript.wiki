@@ -2,6 +2,8 @@ AlgoliaSearch JavaScript client V3 is not backward compatible with V2.
 
 If you have any issue, please contact our team at <support@algolia.com>.
 
+If you were using the Node.js v1.x.x client, see the [[Node.js v1.x.x migration guide]].
+
 ## Table of contents
 
 1. [Migrate your code to V3](#migrate-your-code-to-v3)
