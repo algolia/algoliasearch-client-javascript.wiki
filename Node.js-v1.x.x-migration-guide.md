@@ -97,6 +97,7 @@ Due to the change in the [callback convention](#callback-convention), we modifie
   - We removed client|index.addUserKeyWithValidityAndIndexes(), client|index.updateUserKeyWithValidity(), client|index.updateUserKeyWithValidityAndIndexes()
   - You can now use client|index.addUserKey(acls[, params, callback]) and client|index.updateUserKey(key, acls[, params, callback]). Where params: `{validity: val, maxQueriesPerIPPerHour: val, maxHitsPerQuery:val, indexes: val}`
 - `client.multipleQueries` was renamed and reworked to `client.search`, usage:
+
   ```js
     client.search([{
       indexName: 'some-index',
@@ -114,6 +115,7 @@ Due to the change in the [callback convention](#callback-convention), we modifie
       }
     }], callback)
   ```
+
   - `query` can also be given as `params.query`
 - `index.addObject`
   - Before: index.addObject(content[, callback, objectID])
