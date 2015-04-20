@@ -1,6 +1,6 @@
 You can now use the [algoliasearch-client-js](https://github.com/algolia/algoliasearch-client-js) in all JavaScript environments, using the same unified API.
 
-The new API is not backward compatible with the previous one.
+The new API is not backward compatible with the previous Node.js client, we made a few changes.
 
 If you have any issue, please contact our team at <support@algolia.com>.
 
