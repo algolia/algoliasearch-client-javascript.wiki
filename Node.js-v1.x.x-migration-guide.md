@@ -15,6 +15,7 @@ If you have any issue, please contact our team at <support@algolia.com>.
  - [Isomorphic module](#isomorphic-module)
  - [Promises](#promises)
  - [Automatic keepalive](#automatic-keepalive)
+ - [Proxy support](#proxy-support)
 1. [Can I still use V1?](#can-i-still-use-v1)
 
 ## Migrate your code
@@ -166,7 +167,22 @@ If you pass a callback, you won't get a promise. If no callback passed, you get 
 
 ### Automatic keepalive
 
+In V1, it was up to the user to activate keepalive (by giving an [http Agent](https://nodejs.org/api/http.html#http_class_http_agent)), it is now activated by default.
+
 The Node.js client now automatically use keepalived connections to our servers.
+
+We also provide a `client.destroy()` method to terminate all connections. This is useful when you are
+finished working with the AlogliaSearch client and want your program to exit properly.
+
+### Proxy support
+
+In V1, proxy support was left to the user. It is now supported by default.
+
+If you are behind a proxy, just set `HTTP_PROXY` or `HTTPS_PROXY` environment variables before starting your Node.js program.
+
+```sh
+HTTP_PROXY=http://someproxy.com:9320 node main.js
+```
 
 ## Can I still use V1?
 
