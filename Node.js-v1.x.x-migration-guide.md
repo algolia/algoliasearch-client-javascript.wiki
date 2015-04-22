@@ -165,6 +165,12 @@ No.
 
 If you pass a callback, you won't get a promise. If no callback passed, you get a promise.
 
+### Node.js 0.10, 0.12, iojs compatibility
+
+We are now compatible with major Node.js versions (0.10, 0.12) and iojs.
+
+Our code is automatically tested on all of them.
+
 ### Automatic keepalive
 
 In V1, it was up to the user to activate keepalive (by giving an [http Agent](https://nodejs.org/api/http.html#http_class_http_agent)), it is now activated by default.
