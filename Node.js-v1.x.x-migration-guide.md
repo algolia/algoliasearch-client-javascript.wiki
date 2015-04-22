@@ -12,6 +12,7 @@ If you have any issue, please contact our team at <support@algolia.com>.
  1. [Callback convention](#callback-convention)
  1. [New function signatures](#changed-function-signatures)
 1. [New features](#new-features)
+ - [Node.js 0.10, 0.12 & iojs compatibility](#nodejs-010-012-iojs-compatibility)
  - [Isomorphic module](#isomorphic-module)
  - [Promises](#promises)
  - [Automatic keepalive](#automatic-keepalive)
