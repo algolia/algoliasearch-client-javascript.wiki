@@ -29,7 +29,7 @@ The JavaScript client can be installed with:
 npm install algoliasearch --save
 ```
 
-The previous Node.js-only package [algolia-search](https://www.npmjs.com/package/algolia-search) was [deprecated](https://docs.npmjs.com/cli/deprecate).
+The previous Node.js-only package [algolia-search](https://www.npmjs.com/package/algolia-search) is [deprecated](https://docs.npmjs.com/cli/deprecate).
 
 ### Initialization
 
