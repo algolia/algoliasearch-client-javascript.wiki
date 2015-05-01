@@ -24,7 +24,7 @@ If you were using the Node.js v1.x.x client, see the [[Node.js v1.x.x migration 
 
 ### Where to find the V3?
 
-The latest V3 can always be found at [//cdn.jsdelivr.net/algoliasearch/3/algoliasearch.min.js](//cdn.jsdelivr.net/algoliasearch/3/algoliasearch.min.js).
+The latest V3 can always be found at [//cdn.jsdelivr.net/algoliasearch/3/algoliasearch.min.js](//cdn.jsdelivr.net/algoliasearch/3/algoliasearch.min.js)
 
 If you are using npm, Bower, RequireJS, Browserify, webpack, V3 is compatible with all [module loaders](#umd-compatibility).
 
