@@ -11,6 +11,7 @@ If you have any issue, please contact our team at <support@algolia.com>.
  1. [Initialization](#initialization)
  1. [Callback convention](#callback-convention)
  1. [New function signatures](#changed-function-signatures)
+ 1. [Default timeout](#default-timeout)
 1. [New features](#new-features)
  - [Node.js 0.10, 0.12 & iojs compatibility](#nodejs-010-012-iojs-compatibility)
  - [Isomorphic module](#isomorphic-module)
@@ -130,6 +131,15 @@ Due to the change in the [callback convention](#callback-convention), we modifie
   - Before: index.browse(page, cb[, hitsPerPage])
   - After: index.browse(page[, hitsPerPage, cb])
 - `index.searchDisjunctiveFaceting()` was removed, you can now use the [algoliasearch-helper-js](https://github.com/algolia/algoliasearch-helper-js)
+
+### Default timeout
+
+The default timeout is now 15s (30s in V1).
+
+It is an inactivity timeout which means that as long as
+there are some bytes transferring from you to our servers every 15s you are good.
+
+If you are still experimenting timeouts, makes sure your are not overloading your connection with too much requests.
 
 ## New features
 
