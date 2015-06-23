@@ -201,6 +201,14 @@ If you are behind a proxy, just set `HTTP_PROXY` or `HTTPS_PROXY` environment va
 HTTP_PROXY=http://someproxy.com:9320 node main.js
 ```
 
+You can also use a specific Node.js [httpAgent](https://nodejs.org/api/http.html#http_class_http_agent) by providing it when initializing your client:
+
+```js
+var client = algoliasearch(applicationId, apiKey, {
+  httpAgent: yourOwnHttpAgent
+});
+```
+
 ## Can I still use V1?
 
 Yes. If you are using the V1 of our Node.js client and do not want to upgrade then you can stick to V1.
