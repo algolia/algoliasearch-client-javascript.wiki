@@ -82,7 +82,7 @@ Here's a simple example:
 
 ```html
 <script src="//cdn.jsdelivr.net/algoliasearch/3/algoliasearch.min.js"></script>
-<script src="//cdn.jsdelivr.net/algoliasearch.helper/2/algoliasearch.helper.min.js"></script>
+<script src="//cdn.jsdelivr.net/algoliasearch.helper/1/algoliasearch.helper.min.js"></script>
 <script>
 var client = algoliasearch('GKDHJFHGN', 'kfhjd02dsfklh');
 
