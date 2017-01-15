@@ -82,3 +82,7 @@ index.addUserKey(acls, {
   maxHitsPerQuery: value
 }, callback)
 ```
+
+## forwardToSlaves
+
+`forwardToSlaves` options were renamed to `forwardToReplicas`.
