@@ -1,3 +1,5 @@
+> ⚠️ all these methods will be completely removed in v4
+
 ## client.startQueriesBatch()
 
 To issue multiple queries, use:
