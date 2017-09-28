@@ -109,6 +109,18 @@ index.addUserKey(acls, {
 }, callback)
 ```
 
+## index.deleteByQuery()
+
+This feature is replaced by `index.deleteBy`. `deleteBy` only accepts an object with searchParameters as its first argument.
+
+```js
+index.deleteBy({
+  query: 'something',
+}, callback);
+```
+
+This new method is implemented in an atomic way on our side, instead of browsing and deleting at the client-side before, so there might be differences possible in what exactly get deleted. 
+
 ## forwardToSlaves
 
 `forwardToSlaves` options were renamed to `forwardToReplicas`.
