@@ -2,10 +2,13 @@ This has some more information about error messages:
 
 ## no hosts remaining
 
-> There are no hosts remaining for this app. 
+> There are no hosts remaining for this app.
+> 
 > You can retry this search, and it will try the hosts again. 
+>
 > appId: ${this.appId}
-> see: 
+>
+> see: https://github.com/algolia/algoliasearch-client-javascript/wiki/FAQ#no-hosts-remaining
 
 This error occurs when all hosts for a certain request have been tried out and marked as "down". This does not mean that the host is actually down, but rather that all of the possible hosts have been tried. 
 
