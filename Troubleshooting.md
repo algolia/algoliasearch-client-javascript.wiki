@@ -8,7 +8,7 @@ This has some more information about error messages:
 >
 > appId: ${this.appId}
 >
-> see: https://github.com/algolia/algoliasearch-client-javascript/wiki/FAQ#no-hosts-remaining
+> see: https://github.com/algolia/algoliasearch-client-javascript/wiki/Troubleshooting#no-hosts-remaining
 
 This error occurs when all hosts for a certain request have been tried out and marked as "down". This does not mean that the host is actually down, but rather that all of the possible hosts have been tried. 
 
