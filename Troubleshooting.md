@@ -6,7 +6,7 @@ This has some more information about error messages:
 > 
 > You can retry this search, and it will try the hosts again. 
 >
-> appId: ${this.appId}
+> appId: YOUR_APPID
 >
 > see: https://github.com/algolia/algoliasearch-client-javascript/wiki/Troubleshooting#no-hosts-remaining
 
