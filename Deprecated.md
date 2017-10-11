@@ -119,7 +119,15 @@ index.deleteBy({
 }, callback);
 ```
 
-This new method is implemented in an atomic way on our side, instead of browsing and deleting at the client-side before, so there might be differences possible in what exactly get deleted. 
+This new method is implemented in an atomic way on our side, instead of browsing and deleting at the client-side before, so there might be differences possible in what exactly get deleted.
+
+## index.waitTask()
+
+You can use `waitForCompletion()` now, which has a slightly different syntax:
+
+```js
+index.waitForCompletion({ taskId });
+```
 
 ## forwardToSlaves
 
