@@ -123,7 +123,7 @@ This new method is implemented in an atomic way on our side, instead of browsing
 
 ## index.waitTask()
 
-You can use `waitForCompletion()` now, which has a slightly different syntax:
+You can use `waitForCompletion()` now, which has the same syntax:
 
 ```js
 index.waitForCompletion(taskId, callback);
