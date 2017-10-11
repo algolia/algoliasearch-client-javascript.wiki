@@ -126,7 +126,7 @@ This new method is implemented in an atomic way on our side, instead of browsing
 You can use `waitForCompletion()` now, which has a slightly different syntax:
 
 ```js
-index.waitForCompletion({ taskId });
+index.waitForCompletion(taskId, callback);
 ```
 
 ## forwardToSlaves
