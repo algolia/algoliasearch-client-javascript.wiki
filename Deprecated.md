@@ -121,6 +121,12 @@ index.deleteBy({
 
 This new method is implemented in an atomic way on our side, instead of browsing and deleting at the client-side before, so there might be differences possible in what exactly get deleted.
 
+To delete all objects in an index, you can use `clearIndex`, as before:
+
+```js
+index.clearIndex(callback);
+```
+
 ## forwardToSlaves
 
 `forwardToSlaves` options were renamed to `forwardToReplicas`.
