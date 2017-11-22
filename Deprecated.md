@@ -127,6 +127,16 @@ To delete all objects in an index, you can use `clearIndex`, as before:
 index.clearIndex(callback);
 ```
 
+## similarSearch
+
+This feature is now part of the regular search method. So you can replace the usage by: 
+
+```js
+index.search({
+  similarQuery: 'whatever-query-you-need',
+}, callback);
+```
+
 ## forwardToSlaves
 
 `forwardToSlaves` options were renamed to `forwardToReplicas`.
