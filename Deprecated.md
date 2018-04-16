@@ -60,19 +60,6 @@ client.search([{
 }], callback);
 ```
 
-## client.addUserKeyWithValidity()
-
-You can now use:
-
-```js
-client.addUserKey(acls, {
-  validity: value,
-  maxQueriesPerIPPerHour: value,
-  maxHitsPerQuery: value,
-  indexes: value
-}, callback)
-```
-
 ## client.addUserKey()
 
 ```js
@@ -102,11 +89,11 @@ index.listApiKeys()
 You can now use:
 
 ```js
-index.addUserKey(acls, {
+index.addApiKey(acls, {
   validity: value,
   maxQueriesPerIPPerHour: value,
   maxHitsPerQuery: value
-}, callback)
+})
 ```
 
 ## index.deleteByQuery()
