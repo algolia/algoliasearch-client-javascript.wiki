@@ -98,11 +98,11 @@ index.addApiKey(acls, {
 
 ## index.deleteByQuery()
 
-This feature is replaced by `index.deleteBy`. `deleteBy` only accepts an object with searchParameters as its first argument.
+This feature is replaced by `index.deleteBy`. `deleteBy` only accepts an object with searchParameters as its first argument. The method accepts certain searchParameters, not all of them, [read the documentation](https://www.algolia.com/doc/api-reference/api-methods/delete-by/) to know more.
 
 ```js
 index.deleteBy({
-  query: 'something',
+  filters: 'category:cars',
 }, callback);
 ```
 
