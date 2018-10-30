@@ -114,7 +114,7 @@ To delete all objects in an index, you can use `clearIndex`, as before:
 index.clearIndex(callback);
 ```
 
-## similarSearch
+## index.similarSearch(query[, callback])
 
 This feature is now part of the regular search method. So you can replace the usage by: 
 
